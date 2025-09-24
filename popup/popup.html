@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoMimi Form Filler</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AutoMimi Form Filler</h1>
+    <button id="fillFormBtn" class="btn primary">Fill Form</button>
+    
+    <div class="settings">
+      <h2>Settings</h2>
+      <div class="setting-item">
+        <label for="emailDomain">Default Email Domain:</label>
+        <input type="text" id="emailDomain" placeholder="example.com">
+      </div>
+      <div class="setting-item">
+        <label for="dateFormat">Date Format:</label>
+        <select id="dateFormat">
+          <option value="mm/dd/yyyy">MM/DD/YYYY</option>
+          <option value="dd/mm/yyyy">DD/MM/YYYY</option>
+          <option value="yyyy-mm-dd">YYYY-MM-DD</option>
+        </select>
+      </div>
+      <button id="saveSettingsBtn" class="btn secondary">Save Settings</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
